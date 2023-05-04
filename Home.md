@@ -1,3 +1,3 @@
-Welcome to the Unified_HAL wiki! (test)
+Welcome to the Unified_HAL wiki! 
 
-`void GPIO_Write(char* PORT, int PIN, int VALUE); `
+The Idea here is to document the unified functions as well as vendor specific documentation.
