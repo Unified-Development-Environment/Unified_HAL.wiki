@@ -1,1 +1,1 @@
-gg
+Navigate to the respective folder to read documentation.
